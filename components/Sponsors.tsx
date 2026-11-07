@@ -64,6 +64,7 @@ export default function Sponsors() {
             "Doorstop Education",
             "YRI Fellowship",
             "ArgosX",
+            "Eaon",
           ].map((name, i) => (
             <Reveal key={name} delay={0.08 * i}>
               <div className="group flex aspect-[8/5] flex-col items-center justify-center gap-3 border border-bone/15 bg-panel/50 px-4 transition-colors duration-300 hover:border-royal/40">
